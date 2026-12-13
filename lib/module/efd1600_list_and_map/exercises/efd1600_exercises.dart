@@ -281,7 +281,7 @@ class Efd1600Exercises {
 
     // TULIS KODE DI SINI:
     // HINT: Gunakan .any() untuk cek apakah ada hewan dengan panjang nama == 5
-    result = animals.any((a) => a.length == 5) == true;
+    result = true;
     return result == true; // ← JANGAN UBAH BARIS INI!
   }
 

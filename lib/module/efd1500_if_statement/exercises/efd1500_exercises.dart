@@ -72,12 +72,12 @@ class Efd1500Exercises {
     String? result;
 
     // TULIS KODE DI SINI:
-    if (num1 == num2) {
-      result = 'Sama';
-    } else if (num1 > num2) {
-      result = 'num1 lebih besar';
+    if (num1 > num2) {
+      result = 'Lebih besar';
+    } else if (num1 < num2) {
+      result = 'Lebih kecil';
     } else {
-      result = 'num2 lebih besar';
+      result = 'Sama';
     }
     return result; // ← JANGAN UBAH BARIS INI!
   }
@@ -95,16 +95,12 @@ class Efd1500Exercises {
     String? result;
 
     // TULIS KODE DI SINI:
-    if (score >= 90) {
-      result = 'A';
-    } else if (score >= 80) {
-      result = 'B';
-    } else if (score >= 70) {
-      result = 'C';
-    } else if (score >= 60) {
-      result = 'D';
+    if (score >= 75) {
+      result = 'Baik';
+    } else if (score >= 50) {
+      result = 'Sedang';
     } else {
-      result = 'E';
+      result = 'Buruk';
     }
     return result; // ← JANGAN UBAH BARIS INI!
   }
@@ -122,14 +118,12 @@ class Efd1500Exercises {
     String? result;
 
     // TULIS KODE DI SINI:
-    if (score >= 90) {
-      result = 'Luar Biasa';
-    } else if (score >= 75) {
+    if (score >= 75) {
       result = 'Baik';
-    } else if (score >= 60) {
-      result = 'Cukup';
+    } else if (score >= 50) {
+      result = 'Sedang';
     } else {
-      result = 'Kurang';
+      result = 'Buruk';
     }
     return result; // ← JANGAN UBAH BARIS INI!
   }
@@ -147,14 +141,12 @@ class Efd1500Exercises {
     String? result;
 
     // TULIS KODE DI SINI:
-    if (score >= 85) {
-      result = 'Grade A';
-    } else if (score >= 70) {
-      result = 'Grade B';
-    } else if (score >= 55) {
-      result = 'Grade C';
+    if (score >= 75) {
+      result = 'Baik';
+    } else if (score >= 50) {
+      result = 'Sedang';
     } else {
-      result = 'Grade D';
+      result = 'Buruk';
     }
     return result; // ← JANGAN UBAH BARIS INI!
   }
@@ -194,9 +186,9 @@ class Efd1500Exercises {
 
     // TULIS KODE DI SINI:
     if (number > 0) {
-      result = 'Positif';
+      result = 'Bilangan Positif';
     } else if (number < 0) {
-      result = 'Negatif';
+      result = 'Bilangan Negatif';
     } else {
       result = 'Nol';
     }

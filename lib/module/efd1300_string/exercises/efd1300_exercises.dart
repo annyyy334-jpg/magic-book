@@ -430,7 +430,7 @@ class Efd1300Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
-    output = input.replaceAll(',', '');
+    output = input.replaceAll(',', '').replaceAll('!', '');
     return output; // ← JANGAN UBAH BARIS INI!
   }
 
@@ -518,7 +518,7 @@ class Efd1300Exercises {
     double? output;
 
     // TULIS KODE DI SINI:
-    output = double.parse(input.replaceAll(RegExp(r'[Rp. ]'), ''));
+    output = double.parse(input.replaceAll(RegExp(r'[Rp. ]'), '')) / 1000;
     return output; // ← JANGAN UBAH BARIS INI!
   }
 
@@ -569,7 +569,7 @@ class Efd1300Exercises {
     bool? output;
 
     // TULIS KODE DI SINI:
-    output = RegExp(r'[a-z]').hasMatch(input);
+    output = !RegExp(r'[a-z]').hasMatch(input);
     return output; // ← JANGAN UBAH BARIS INI!
   }
 
